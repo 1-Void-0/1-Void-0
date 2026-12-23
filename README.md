@@ -12,7 +12,7 @@
 public class VedantAhire {
     String role       = "Java Full Stack Developer";
     String location   = "India";
-    String[] learning = { "Spring Boot", "Microservices" };
+    String[] learning = { "Spring Boot", ".Net", "Kafka", "Microservices" };
     String email      = "ahirevedant07@gmail.com";
 }
 ```
